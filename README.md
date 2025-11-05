@@ -48,8 +48,10 @@ O foco do desenvolvimento está na **organização semântica**, **uso correto d
 
 **Mateus Santos**  
 📚 Disciplina: Desenvolvimento Front-End para Web  
-
-## 🗂️ Como Acessar
-**Acesse:** 
 🏫 Instituição: Cruzeiro do Sul Virtual  
 🐾 Projeto: **Dom’s Pet | Amor e cuidado que transformam vidas.**
+
+
+## 🗂️ Como Acessar
+**Acesse:** https://matdsan2208.github.io/atividade2-html-e-css/
+
